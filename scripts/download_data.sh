@@ -20,6 +20,10 @@ unzip -o /tmp/news_dev.zip -d ${data_root}
 wget -O /tmp/news_dev.zip https://archive.org/download/news_test_202605/news_test.zip
 unzip -o /tmp/news_dev.zip -d ${data_root}
 
+# phonebook test set
+wget -O /tmp/phonebook_test.zip https://archive.org/download/phonebook_test/phonebook_test.zip
+unzip -o /tmp/phonebook_test.zip -d ${data_root}
+
 # wiki
 wget -qO - https://huggingface.co/datasets/procesaur/cirilica/resolve/main/sr_wiki_dev.jsonl | python3 tools/hf_unpack.py --output ${data_root}/wiki_dev/cyr
 wget -qO - https://huggingface.co/datasets/procesaur/cirilica/resolve/main/sr_wiki_test.jsonl | python3 tools/hf_unpack.py --output ${data_root}/wiki_test/cyr
