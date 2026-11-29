@@ -11,6 +11,7 @@ out_root=${script_dir}/../out
 
 dataset_list=all.txt
 # dataset_list=tiny.txt
+# dataset_list=phonebook_only.txt
 
 # make sure that we have output dir
 mkdir -p ${out_root}
