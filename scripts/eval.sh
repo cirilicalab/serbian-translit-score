@@ -29,6 +29,7 @@ sem -j 16 ${script_dir}/eval_one.sh filiparag_translitrs ${dataset_list}
 sem -j 16 ${script_dir}/eval_one.sh turanjanin_sr_lang_tools ${dataset_list}
 sem -j 16 ${script_dir}/eval_one.sh turanjanin_sr_lang_tools_ascii ${dataset_list}
 sem -j 16 ${script_dir}/eval_one.sh eevan78_translit ${dataset_list}
+sem -j 16 ${script_dir}/eval_one.sh dungodong ${dataset_list}
 
 # wait for jobs to finish
 sem --wait

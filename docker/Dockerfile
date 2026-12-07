@@ -63,6 +63,17 @@ RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
 ENV PATH="/root/.cargo/bin:${PATH}"
 RUN cargo install translitrs --root /usr/local
 
+# Java transliteration
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+        openjdk-21-jdk \
+        git \
+        curl \
+        ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+
+COPY scripts/dungodung_transliterator.sh /usr/local/bin/dungodung_transliterator.sh
+RUN /usr/local/bin/dungodung_transliterator.sh
 
 # Set default command
 CMD ["/bin/bash"]
